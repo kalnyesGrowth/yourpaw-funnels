@@ -417,6 +417,24 @@
       margin-top: 40px;
     }
 
+    /* ──────────── SECTION IMAGES ──────────── */
+    .section-image {
+      width: 100%;
+      margin: 36px 0 0;
+      display: block;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .section-image img {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 10px;
+    }
+    .section-image + h2 {
+      margin-top: 20px;
+    }
+
     /* ──────────── RESPONSIVE ──────────── */
     @media (max-width: 600px) {
       .article-wrap { padding: 24px 18px 60px; }
@@ -425,6 +443,16 @@
       .cta-btn { font-size: 15px; padding: 14px 28px; }
       .byline { flex-wrap: wrap; }
       .byline-date { width: 100%; }
+      /* Full-bleed images on mobile — like PurrVita */
+      .section-image {
+        margin-left: -18px;
+        margin-right: -18px;
+        width: calc(100% + 36px);
+        border-radius: 0;
+      }
+      .section-image img {
+        border-radius: 0;
+      }
     }
   </style>
 </head>
@@ -504,6 +532,12 @@
       Then something happened at a veterinary nutrition conference in Nashville that changed everything I thought I knew about feline GI health.
     </p>
 
+    <!-- IMG-1: Wound-opener — cat in pre-vomit posture
+         Higgsfield prompt: "Photorealistic close-up of a tabby cat hunched on hardwood floor, neck stretched downward in classic pre-vomit posture, eyes half-closed, visibly uncomfortable. Warm indoor lighting, shallow depth of field, slightly desaturated. Emotionally distressing. High resolution editorial photography." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=720&q=80" alt="A cat hunched over in the distressing vomiting posture that every cat parent knows too well" loading="lazy" />
+    </div>
+
     <h2>The Presentation That Stopped Me Cold</h2>
 
     <p>
@@ -541,6 +575,12 @@
     <p>
       "The GI tract is one of the first systems to show signs of taurine insufficiency," he said. "Before the heart shows anything. Before the retina shows anything. The gut is the early warning system that we're not reading correctly."
     </p>
+
+    <!-- IMG-2: Mechanism — premium food destroyed by processing
+         Higgsfield prompt: "Photorealistic shot of a premium cat food bag on a dark industrial conveyor belt surrounded by heat/steam from a commercial dryer oven. The bag label is crisp and visible. Dramatic high-contrast lighting, dark industrial background. Text overlay can be added: '70% of taurine destroyed before it reaches the bowl'." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1585664811087-47f65abbad64?w=720&q=80" alt="Premium cat food bag — the processing that destroys the nutrients your cat depends on" loading="lazy" />
+    </div>
 
     <h2>Why Your Cat's Food Isn't Enough — Even If It Says "Complete and Balanced"</h2>
 
@@ -599,6 +639,12 @@
       Empty bucket.
     </p>
 
+    <!-- IMG-3: Failed single supplements — three bottles with X marks
+         Higgsfield prompt: "Clean product photography of three single-ingredient supplement bottles on a white surface, each with a large red X stamped across them. Labels read 'TAURINE ONLY'. The middle bottle is tipped slightly. Clinical look, harsh overhead light. Creates the 'pouring into a broken bucket' feeling." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1584308666744-24d5c474f2ae?w=720&q=80" alt="Single-ingredient taurine supplements — missing the three absorption pathways that determine whether taurine actually reaches your cat's heart" loading="lazy" />
+    </div>
+
     <h2>The Three-Pathway Problem That Single Supplements Miss</h2>
 
     <p>
@@ -628,6 +674,12 @@
     <p>
       I spent two weeks searching for a supplement that addressed all three pathways simultaneously. Most products were single-ingredient. Some had taurine + one cofactor. Only one had all four components in a formulation specifically designed around the absorption science.
     </p>
+
+    <!-- IMG-4: Solution reveal — cat eating with product in scene
+         Higgsfield prompt: "Photorealistic lifestyle photo of a healthy orange tabby cat eating wet food from a white ceramic bowl. A small white powder container labeled 'Complete Taurine Defense' is placed naturally to the left of the bowl on a warm wooden surface. Cat looks alert and engaged. Shallow depth of field, warm kitchen window light." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1548247416-ec66f4900b2e?w=720&q=80" alt="Oliver eating — the simple one-scoop habit that ended two years of vomiting" loading="lazy" />
+    </div>
 
     <h2>What I Found — And What Happened to Oliver</h2>
 
@@ -668,6 +720,12 @@
         <div class="timeline-week">Week 6 — Present</div>
         <div class="timeline-text">Oliver has vomited once in six weeks — a hairball, identifiable by the shape, not undigested food. His weight is stable. Energy is normal. He meets me at the door again.</div>
       </div>
+    </div>
+
+    <!-- IMG-5: Authority — Jennifer persona with cat
+         Higgsfield prompt: "Portrait of a professional woman in her late 30s, light blue scrubs top, holding a healthy tabby cat at a clinical reception area or home office. Warm, approachable expression. Credible and knowledgeable look. Natural light from a window. Editorial portrait photography style." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1576201836106-db1758fd1c97?w=720&q=80" alt="Jennifer Walsh — feline nutrition consultant, former vet tech, the person who found what 47 other cat parents needed" loading="lazy" />
     </div>
 
     <h2>I Started Recommending It to Clients. Here's What Happened.</h2>
@@ -711,6 +769,12 @@
       It does not sound like nothing.
     </p>
 
+    <!-- IMG-6: Failed products gallery — discrediting alternatives
+         Higgsfield prompt: "Flat lay photo on a kitchen counter showing 4–5 cat products: a Hill's prescription diet bag, a hairball remedy gel tube, a grain-free food bag, a single-ingredient supplement jar. Each product has a bold red X overlaid across it. Products slightly scattered, not neat. Overhead shot, harsh light." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1601758125946-6ec2ef64daf8?w=720&q=80" alt="Everything most cat parents try — and why none of it addresses the actual absorption problem" loading="lazy" />
+    </div>
+
     <h2>Why Everything Else You've Tried Hasn't Fixed It</h2>
 
     <table class="compare-table">
@@ -752,6 +816,12 @@
     <div class="inline-cta">
       <p>The one daily scoop that closes all three taurine gaps at once</p>
       <a href="https://yourpawcom.store/products/cats-taurine-supplement">See Complete Taurine Defense™ →</a>
+    </div>
+
+    <!-- IMG-7: Product science — 4 ingredients + product
+         Higgsfield prompt: "Clean editorial flatlay on white marble: the Complete Taurine Defense powder container in center, surrounded by the four key ingredients arranged elegantly — small crystalline piles labeled 'Taurine', 'Glycine', a vitamin E capsule, and a zinc tablet. Soft diffused natural light, premium supplement photography style." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1517093157656-b9eccef91cb1?w=720&q=80" alt="The four-ingredient formulation that closes all three taurine absorption pathways at once" loading="lazy" />
     </div>
 
     <h2>What Makes Complete Taurine Defense™ Different</h2>
@@ -799,6 +869,12 @@
         <p class="review-text">"She's 11 years old. I thought chronic vomiting was just part of having a senior cat. It's not. Three weeks on this and Cleo is eating full meals and keeping them down. I wish someone had told me about this two years ago."</p>
         <div class="reviewer-name">— Sandra H., senior cat parent</div>
       </div>
+    </div>
+
+    <!-- IMG-9: Transformation — cat alert, energetic, meeting owner
+         Higgsfield prompt: "Photorealistic photo of a healthy orange tabby cat standing alert at a front door, looking up excitedly as if greeting someone arriving home. Bright eyes, upright tail, clearly energetic. Warm afternoon light through the door. Represents restored vitality — 'He meets me at the door again'." -->
+    <div class="section-image">
+      <img src="https://images.unsplash.com/photo-1533743983669-94fa5c4338ec?w=720&q=80" alt="Oliver meeting me at the door again — the moment that made two years of searching worth it" loading="lazy" />
     </div>
 
     <h2>What I Tell Every Client Now</h2>
